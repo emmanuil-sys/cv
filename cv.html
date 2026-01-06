@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Emmanuil Alhazov</title>
+    <style>
+        /* Основные стили для страницы */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+
+        /* Контейнер для контента */
+        .cv-container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Стили заголовков */
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+        }
+
+        h2 {
+            color: #2980b9;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        h3 {
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        /* Оформление фото */
+        .profile-pic {
+            float: right;
+            border-radius: 50%;
+            border: 3px solid #3498db;
+            object-fit: cover;
+        }
+
+        /* Стили для ссылок и кнопок */
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        /* Списки и мелкие детали */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #eee;
+            margin: 20px 0;
+        }
+
+        .experience-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .experience-header img {
+            vertical-align: middle;
+        }
+
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 600px) {
+            .profile-pic {
+                float: none;
+                display: block;
+                margin: 0 auto 20px;
+            }
+            body {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <img src="mypic.jpg" alt="Фото Emmanuil Alhazov" width="150" height="150" class="profile-pic">
+
+    <h1 id="title">Emmanuil Alhazov</h1>
+    <p style="font-size: 1.2em; color: #7f8c8d; margin-top: 5px;">QA Engineer</p>
+
+    <hr>
+
+    <h3>Contact information</h3>
+    <p>
+        <strong>Phone:</strong> +972 52 346 7391<br>
+        <strong>Email:</strong> <a href="mailto:alhazovemmanuil@gmail.com">alhazovemmanuil@gmail.com</a>
+    </p>
+    
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <form action="https://t.me/kocktevran" method="get" target="_blank">
+            <button type="submit">Contact in Telegram</button>
+        </form>
+        <a href="https://t.me/kocktevran" target="_blank">
+            <img src="tgpic.png" alt="Telegram" width="25">
+        </a>
+    </div>
+    
+    <hr>
+
+    <h2>Summary</h2>
+    <p>
+        Goal-driven QA Engineer with experience in software testing and technical support.<br>
+        Expert in manual testing and Agile collaboration to deliver robust, user-friendly applications.
+    </p>
+
+    <h2>Experience</h2>
+
+    <div class="experience-header">
+        <h3>Manual QA Engineer, Pango, Israel</h3>
+        <a href="https://www.pango.co.il" target="_blank">
+            <img src="pango.png" alt="pango" width="60">
+        </a>
+    </div>
+    <p><i>Jan 2025 - Oct 2025</i></p>
+    <ul>
+        <li>Developed and executed comprehensive test plans and test cases for mobile (iOS/Android) and web applications.</li>
+        <li>Performed manual functional, regression, and usability testing to ensure product quality before release.</li>
+        <li>Conducted API testing using Postman to validate backend services and data integrity.</li>
+        <li>Worked closely with developers and product managers in an Agile (Scrum) environment, reporting bugs and verifying fixes using JIRA.</li>
+    </ul>
+
+    <div class="experience-header">
+        <h3>Manual QA Engineer, Gett, Israel</h3>
+        <a href="https://www.gett.com/" target="_blank">
+            <img src="gett.jpg" alt="Gett" width="60">
+        </a>
+    </div>
+    <p><i>Jun 2024 - Dec 2024</i></p>
+    <ul>
+        <li>Troubleshoot 30+ daily Android/iOS app issues; reproduce defects, file tickets, validate fixes.</li>
+        <li>Authored 20+ KB articles, cutting repeat inquiries by 15%.</li>
+        <li>Coordinated bug prioritization with QA; reduced resolution time by 25%.</li>
+        <li>Executed regression and smoke tests for beta releases.</li>
+    </ul>
+
+    <div class="experience-header">
+        <h3>Manual QA Engineer, Yango, Israel</h3>
+        <a href="https://deli.yango.com/" target="_blank">
+            <img src="Yango.png" alt="Yango" width="60">
+        </a>
+    </div>
+    <p><i>Apr 2023 - Dec 2023</i></p>
+    <ul>
+        <li>Resolved 50+ inquiries/day with 95% CSAT.</li>
+        <li>Built Postman collections for automated API checks; cut manual effort 40%.</li>
+        <li>Discovered crash patterns; collaborated on patch, reducing crashes 30%.</li>
+        <li>Performed exploratory testing; reported edge cases.</li>
+    </ul>
+
+    <h2>Education</h2>
+    
+    <h3>Software Practical Engineer (Handesa'i)</h3>
+    <p><strong>Ashkelon Academic College</strong> | <i>Currently studying</i></p>
+    <p><strong>Key topics:</strong> Java, HTML, CSS, SQL, Assembler.</p>
+
+    <h3>QA Software Testing Course</h3>
+    <p><strong>SV College, Tel Aviv</strong> | <i>2022-2023</i></p>
+    <p><strong>Key topics:</strong> Test Strategy, Selenium, Cypress, JMeter, REST Assured, BDD.</p>
+
+    <h2>Skills</h2>
+    <p><strong>Testing:</strong> Manual (functional, regression, UAT), API (Postman, REST Assured), Performance (JMeter)</p>
+    <p><strong>CI/CD & Tools:</strong> Jenkins, GitLab CI, Docker, Git, JIRA, TestRail</p>
+    <p><strong>Languages:</strong> Python, SQL, Java, HTML/CSS, Assembler</p>
+    <p><strong>Practices:</strong> Agile (Scrum/Kanban), BDD, Risk-based & Exploratory Testing</p>
+
+    <h2>Languages</h2>
+    <p>English, Hebrew, Russian, Kazakh</p>
+
+    <hr>
+
+    <form action="#title" method="get">
+        <button type="submit">↑ BACK TO TOP</button>
+    </form>
+</div>
+
+</body>
+</html>
